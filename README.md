@@ -110,8 +110,8 @@ Before you begin, ensure you have:
 ### 2️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/amine-akrout/customer-support-agentic-rag.git
-cd customer-support-agentic-rag
+git clone https://github.com/amine-akrout/customer-support-agentic-rag.git](https://github.com/wjeroen/agentic-rag.git
+cd agentic-rag
 ```
 
 ### 3️⃣ Environment Setup
@@ -250,3 +250,4 @@ If you find this project useful, please consider giving it a star! 🌟
 For questions or feedback, please open an issue in the repository.
 
 ---
+
